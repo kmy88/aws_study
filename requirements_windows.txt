@@ -1,0 +1,4 @@
+# Windows 클라이언트 의존성
+# 설치: pip install -r requirements_windows.txt
+
+pynput>=1.7.6

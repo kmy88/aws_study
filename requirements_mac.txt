@@ -1,0 +1,4 @@
+# Mac 호스트 의존성
+# 설치: pip install -r requirements_mac.txt
+
+pynput>=1.7.6
